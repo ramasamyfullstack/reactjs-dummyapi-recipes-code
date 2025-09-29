@@ -1,0 +1,19 @@
+.news-list {
+  padding: 20px;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.load-more-wrapper {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.error {
+  color: red;
+  text-align: center;
+}

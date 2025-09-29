@@ -21,7 +21,6 @@ const RecipeCollection = () => {
 
           <div className="recipe-content">
             <h2>{recipe.name}</h2>
-
             <div className="recipe-meta">
               <strong>Prep:</strong> {recipe.prepTimeMinutes} min |{" "}
               <strong>Cook:</strong> {recipe.cookTimeMinutes} min |{" "}
